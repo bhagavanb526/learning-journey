@@ -1,1 +1,2 @@
 Notes
+    For now its a plain repo
